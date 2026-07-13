@@ -89,5 +89,5 @@ streamlit run app.py
 
 <h2>🚀 Live Demo</h2>
 <p>
-👉 https://demandiq-salesintelligenceplatform.streamlit.app/
+👉 https://sales-forecasting-demand-intelligence-system-iwprfcbdwxdzhfqxq.streamlit.app/
 </p>
